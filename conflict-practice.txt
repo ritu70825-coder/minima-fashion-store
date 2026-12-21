@@ -1,0 +1,2 @@
+Welcome to MINIMA.
+Version from feature branch.

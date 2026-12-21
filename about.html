@@ -1,46 +1,182 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>About|MINIMA</title>
+    <title>About | MINIMA</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Navigation -->
     <header>
         <nav class="navbar">
 
             <h2 class="logo">MINIMA</h2>
 
-            <ul class="nav-links">
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="shop.html">Shop</a></li>
                 <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
 
-            <button class="cart-button">Cart (0)</button>
+            <div class="nav-actions">
+                <button class="cart-icon-button" aria-label="Shopping cart">
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="25" height="25"
+         viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="1.7"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+
+        <circle cx="9" cy="21" r="1"/>
+        <circle cx="20" cy="21" r="1"/>
+        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+
+    </svg>
+
+    <span id="cart-count" class="cart-count">0</span>
+
+</button>
+
+                <button id="theme-toggle" class="theme-toggle">
+                    🌙
+                </button>
+            </div>
+
+            <div id="cart-items"></div>
 
         </nav>
     </header>
 
+
     <main>
 
-        <section class="about-section">
+        <!-- About Hero -->
+        <section class="about-hero">
 
-            <h1>About MINIMA</h1>
+            <p class="tagline">GET TO KNOW US</p>
+
+            <h1>Less, but better.</h1>
 
             <p>
                 We believe fashion should be simple,
                 comfortable and timeless.
+                MINIMA is about finding confidence
+                in the things that matter most.
             </p>
 
         </section>
 
+
+        <!-- Our Story -->
+        <section class="about-story">
+
+            <div class="story-image">
+                <img
+                    src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=80"
+                    alt="Fashion and everyday style">
+            </div>
+
+            <div class="story-content">
+
+                <p class="tagline">OUR STORY</p>
+
+                <h2>Fashion made simple.</h2>
+
+                <p>
+                    At MINIMA, we believe that great style
+                    doesn't have to be complicated.
+                    It's about choosing pieces that feel
+                    good, look effortless and fit naturally
+                    into everyday life.
+                </p>
+
+                <p>
+                    We focus on clean designs, comfortable
+                    styles and timeless essentials that
+                    you can wear with confidence.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Our Philosophy -->
+        <section class="about-philosophy">
+
+            <p class="tagline">WHAT WE BELIEVE IN</p>
+
+            <h2>Our Philosophy</h2>
+
+            <div class="philosophy-container">
+
+                <div class="philosophy-card">
+                    <span>01</span>
+                    <h3>Simplicity</h3>
+                    <p>
+                        Clean designs and effortless
+                        styles that never feel excessive.
+                    </p>
+                </div>
+
+                <div class="philosophy-card">
+                    <span>02</span>
+                    <h3>Comfort</h3>
+                    <p>
+                        Everyday fashion should feel
+                        as good as it looks.
+                    </p>
+                </div>
+
+                <div class="philosophy-card">
+                    <span>03</span>
+                    <h3>Timelessness</h3>
+                    <p>
+                        Styles that go beyond trends
+                        and stay relevant.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Closing Section -->
+        <section class="about-cta">
+
+            <h2>Find your everyday style.</h2>
+
+            <p>
+                Discover pieces that make simplicity
+                look beautiful.
+            </p>
+
+            <a href="shop.html">Explore Collection →</a>
+
+        </section>
+
     </main>
+
+
+    <script src="script.js"></script>
 
 </body>
 </html>

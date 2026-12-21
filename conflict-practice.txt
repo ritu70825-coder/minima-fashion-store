@@ -1,2 +1,0 @@
-Welcome to MINIMA.
-Conflict resolved by combining both branch changes.

@@ -1,2 +1,2 @@
 Welcome to MINIMA.
-Version from feature branch.
+Conflict resolved by combining both branch changes.
